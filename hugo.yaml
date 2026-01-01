@@ -1,0 +1,23 @@
+baseURL: https://mustoe.dev/
+languageCode: en-us
+title: Noah Mustoe
+theme: ["PaperMod"]
+menu:
+  main:
+    - name: Blog
+      url: /posts/
+params:
+  ShowReadingTime: true
+  socialIcons:
+    - name: linkedin
+      url: https://www.linkedin.com/in/noahmustoe/
+    - name: hackthebox
+      url: https://app.hackthebox.com/public/users/57642
+    - name: github
+      url: https://github.com/cobradev4
+    - name: email
+      url: mailto:contact@mustoe.dev
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

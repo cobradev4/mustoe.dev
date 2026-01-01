@@ -1,0 +1,19 @@
+.home-headshot {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+
+    img {
+        width: 12rem;
+        height: auto;
+        border-radius: 1rem;
+    }
+}
+
+.home-bio {
+    text-align: center;
+}
+
+.social-icons a {
+    box-shadow: none;
+}
