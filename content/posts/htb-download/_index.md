@@ -1,5 +1,5 @@
 ---
-title: HTB Download
+title: HTB Download Writeup
 date: 2023-08-10
 ---
 
