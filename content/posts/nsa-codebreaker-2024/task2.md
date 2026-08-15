@@ -1,6 +1,6 @@
 ---
 Title: Task 2
-_build:
+build:
     list: never
 ---
 

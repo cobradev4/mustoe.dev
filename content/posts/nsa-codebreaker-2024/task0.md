@@ -1,6 +1,6 @@
 ---
 Title: Task 0
-_build:
+build:
     list: never
 ---
 
